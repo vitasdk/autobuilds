@@ -1,12 +1,12 @@
 {
   "candidate": {
-    "build_id": "sha256:2e58687c660693065c0ae76bfb614e0c07991e81c23b092b32d40d2af7250ab0",
-    "core_snapshot": "sdk-snapshot-20261128.981.1",
-    "run": "46153181563",
-    "status": "promoted",
-    "version": "0.20261128.330"
+    "build_id": "sha256:2658530f9dc5ce59c53993f60604839d5f6b9742ecda1de09b82f7c0714150ca",
+    "core_snapshot": null,
+    "run": "47822651450",
+    "status": "building",
+    "version": "0.20261207.331"
   },
-  "generation": 98,
+  "generation": 99,
   "profile": "vita",
   "schema": 1
 }
