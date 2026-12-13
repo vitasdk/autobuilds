@@ -3,7 +3,7 @@
     "build_id": "sha256:8a3a2acda03f716927d3567135bf148cbe285ef053462afac5e02fdc75eaa8c2",
     "core_snapshot": "sdk-snapshot-20261213.1005.1",
     "run": "49137727864",
-    "status": "packages_building",
+    "status": "promoted",
     "version": "0.20261213.332"
   },
   "generation": 100,
