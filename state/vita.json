@@ -1,9 +1,9 @@
 {
   "candidate": {
     "build_id": "sha256:f3429c9bcf6c930c39f9e2f51aab0cc0030f91b31f414ae9dc76dd367397e6ef",
-    "core_snapshot": null,
+    "core_snapshot": "sdk-snapshot-20261216.1010.1",
     "run": "49755596835",
-    "status": "building",
+    "status": "packages_building",
     "version": "0.20261214.333"
   },
   "generation": 103,
