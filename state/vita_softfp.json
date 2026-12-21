@@ -3,7 +3,7 @@
     "build_id": "sha256:8850705174b8b588d9de2d4e64c29cc7bd107237b662588d03e79c65a150049a",
     "core_snapshot": "sdk-vita_softfp-snapshot-20261220.1025.1",
     "run": "50684394463",
-    "status": "packages_building",
+    "status": "promoted",
     "version": "0.20261220.334"
   },
   "generation": 4,
