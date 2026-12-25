@@ -1,12 +1,12 @@
 {
   "candidate": {
-    "build_id": "sha256:8850705174b8b588d9de2d4e64c29cc7bd107237b662588d03e79c65a150049a",
-    "core_snapshot": "sdk-vita_softfp-snapshot-20261220.1025.1",
-    "run": "50684394463",
-    "status": "promoted",
-    "version": "0.20261220.334"
+    "build_id": "sha256:729b61aa9d45560f28169df6237fc6e4d132259eda5e3950a8a48628fdd1ae67",
+    "core_snapshot": null,
+    "run": "51777999840",
+    "status": "building",
+    "version": "0.20261225.335"
   },
-  "generation": 4,
+  "generation": 5,
   "profile": "vita_softfp",
   "schema": 1
 }
