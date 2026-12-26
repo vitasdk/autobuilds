@@ -2,11 +2,11 @@
   "candidate": {
     "build_id": "sha256:f6b56e4cfddd42d7887decf7cda71a252109c030f5c43bf6d360982d0810c47e",
     "core_snapshot": null,
-    "run": "51928064723",
+    "run": "51953735610",
     "status": "building",
     "version": "0.20261226.337"
   },
-  "generation": 107,
+  "generation": 108,
   "profile": "vita",
   "schema": 1
 }
