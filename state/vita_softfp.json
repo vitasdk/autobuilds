@@ -1,12 +1,12 @@
 {
   "candidate": {
-    "build_id": "sha256:0584f18a379d791445ff027614e3538cd141fe7ca64b76ff588c47dfb316ff4d",
+    "build_id": "sha256:dd9a72e7ab4a5fcf0a999ee294e85c832e2923030d811eb53fec8099edc6a7cd",
     "core_snapshot": null,
-    "run": "52090527394",
+    "run": "52279579367",
     "status": "building",
-    "version": "0.20261227.338"
+    "version": "0.20261228.339"
   },
-  "generation": 8,
+  "generation": 9,
   "profile": "vita_softfp",
   "schema": 1
 }
